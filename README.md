@@ -94,9 +94,9 @@ console.log(`Итерация: ${i}`);
 
 ## Список использованных источников
 
-1. Документация MDN Web Docs (MDN Web Docs).
-2. Официальная документация Node.js (Node.js).
-3. Учебные материалы по JavaScript.
+1. Обучающие материалы на Utube:
+[видео](https://www.youtube.com/watch?v=d4CMlsqTXN4&list=PLuY6eeDuleIMtvOvJBAbakwcIdEt7IAXT&index=9)
+2. Учебные материалы по JavaScript.
 
 ## Дополнительные важные аспекты
 
